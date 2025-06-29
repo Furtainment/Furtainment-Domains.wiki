@@ -54,7 +54,7 @@ Each key typically points to a `@type`-based schema-compliant object (e.g. `Crea
 
 - **Keep schema consistent**: Prefer schema.org types and avoid breaking references.
 - **Use `@id` values** for linking objects (e.g. character > show > creator).
-- **Compact, not bloated**: This file is meant to index—not host—all detailed data.
+- **Compact, but meaningful: This file is designed to serve as a centralized index of structured information—including essential bios, summaries, and metadata—without duplicating full-length creative works or media assets.
 
 ---
 
