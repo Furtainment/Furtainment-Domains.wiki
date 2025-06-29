@@ -1,0 +1,1 @@
+Is a structured .json AI ingestible Data Index, containing information about the website, staff, shows, movies, characters, creators etc.
